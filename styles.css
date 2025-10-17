@@ -650,7 +650,11 @@ body {
 }
 
 .newsletter-card {
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+  background: linear-gradient(
+    135deg,
+    rgba(59, 130, 246, 0.1) 0%,
+    rgba(139, 92, 246, 0.1) 100%
+  );
   border: 1px solid rgba(59, 130, 246, 0.3);
   border-radius: 1.5rem;
   padding: 3rem;
@@ -703,6 +707,7 @@ body {
 }
 
 .newsletter-button {
+  text-decoration: none;
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
@@ -723,6 +728,11 @@ body {
   box-shadow: 0 0 40px rgba(59, 130, 246, 0.6);
 }
 
+
+.newsletter-button span:visited{
+  color: #ffffff;
+}
+
 /* Footer */
 .footer {
   background: rgba(10, 10, 15, 0.95);
@@ -731,8 +741,8 @@ body {
 }
 
 .footer-content {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
+  display: flex;
+  flex-direction: row;
   gap: 3rem;
   margin-bottom: 3rem;
 }
@@ -769,7 +779,7 @@ body {
   background: rgba(59, 130, 246, 0.2);
   border-color: rgba(59, 130, 246, 0.5);
   box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
-  transform: translateY(-2px);
+  transform: translateY(-2px);  
 }
 
 .social-link svg {
@@ -793,7 +803,17 @@ body {
   gap: 0.75rem;
 }
 
+.footer-links {
+  display: flex;
+  justify-content: space-around;
+
+  .footer-column {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
 .footer-link {
+  display: block;
   color: #a0a0a0;
   text-decoration: none;
   transition: color 0.3s ease;
@@ -861,4 +881,260 @@ body {
   .footer-content {
     grid-template-columns: 1fr;
   }
+}
+
+.T1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.leaguebanner {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Rajdhani", sans-serif;
+  color: #e0e0e0;
+  background-image: url(public/1013058.jpeg);
+  padding-top: 96px;
+  padding-bottom: 40px;
+  background-size: fit;
+  width: 1280px;
+  height: 3840px;
+  gap: 50px;
+}
+
+#T1title{
+  margin-bottom: 0px;
+}
+
+.T1profile {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  width: 1142px;
+  height: 883px;
+  border: solid rgb(40, 151, 206, );
+  border-radius: 80px;
+  background-color: rgb(15, 15, 25, 80%);
+}
+
+.T1banner {
+  display: flex;
+  align-items: left;
+  width: 1139px;
+  height: 685px;
+  background-image: url(public/f403ec87-t1-lck-summer-2024-roster.jpg);
+  background-position: center;
+  background-size: cover;
+  border-radius: 81px;
+  opacity: 1;
+}
+
+.T1bar {
+  display: flex;
+  flex-direction:row;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 198px;
+  width: 1142px;
+  padding: 34px 21px;
+  gap: 73px;
+}
+
+.T1container {
+  height: 140px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content:  center;
+  color: #3B82F6;
+  gap: 10px;
+}
+
+.T1container p{
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 26px;
+}
+
+.T1logo{
+  align-items: center;
+  width: 172px;
+  height: 140px;
+  border-radius: 50px;
+  border: solid;
+  background-image: url(public/téléchargement.png);
+  background-size: fit;
+  background-position: center;
+  transition: all 0.3s ease;
+}
+
+.T1logo:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2);
+}
+
+#container1{
+  border-right: solid 5px rgb(153, 180, 175, 20%);
+}
+
+#container2{
+  border-left: solid 5px rgb(153, 180, 175, 20%);
+}
+
+
+.T1teaminfo{
+  height: 2594px;
+  width: 1232px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.T1card{
+ display: flex;
+ flex-direction: row;
+ justify-content: space-between;
+ align-items: center;
+ padding: 24px;
+ gap: 80px;
+}
+
+.T1memberpic{
+  width: 286px;
+  height: 403px;
+  border: solid rgb(40, 151, 206,29);
+  border-radius: 60px;
+  background-color: rgb(15, 15, 25,80%);
+  background-image: url(public/Zeus.webp);
+  background-size: cover;
+  background-position: center;
+  transition: all 0.3s ease;
+}
+
+.T1memberpic:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgb(112, 233, 242);
+  border: solid rgb(40, 151, 206,29);
+}
+
+.T1memberinfo{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 20px 30px;
+  border: solid rgb(40, 151, 206,29);
+  border-radius: 60px;
+  background-color: rgb(15, 15, 25,80%);
+  width: 707px;
+  height: 403px;
+  transition: all 0.3s ease;
+}
+
+.T1memberinfo:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgb(112, 233, 242);
+  border: solid rgb(40, 151, 206,29);
+}
+
+.T1highlights{
+ font-size: 24px;
+}
+
+.T1memberinfo ul{
+  height: 185px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: start;
+  list-style-type: none;
+  padding-left: 50px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.T1name{
+  color: #E22124;
+}
+
+#Zeus{
+  background-image: url(public/Zeus.webp);
+}
+
+#Faker{
+  background-image: url(public/Faker.webp);
+}
+
+#Oner{
+  background-image: url(public/Oner.webp);
+}
+
+#Gumayusi{
+  background-image: url(public/Gumayusi.webp);
+}
+
+#Keria{
+  background-image: url(public/T1_Keria_2024_Split_1.webp);
+}
+
+.Articlemain{
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  background :linear-gradient(135deg, rgb(59, 130, 246,20%),rgb(139, 92, 246,20%),rgb(236, 72, 153,20%));
+  background-size: cover;
+  width: 1280px;
+  height: 2600px;
+  gap: 83px;
+  padding:130px 60px;
+}
+.Articlecontainer{
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  width: 1158px;
+  height: 2300px;
+  gap: 46px;
+  background-color: rgb(15, 15, 25,50%);
+  padding: 50px 24px;
+  background-size: fill;
+  border-radius: 50px;
+  border: solid 1px ;
+  border-color: rgb(29, 217, 235) ;
+}
+
+.Articletitle{
+ color: #ffffff;
+ font-size: 60px;
+}
+
+.Aritcleimage{
+  width: 1025px;
+  height: 561px;
+  background-image:url(public/T1\ Celebrating.jpg);
+  background-size: cover;
+  border: solid 1px;
+  border-radius: 24px;
+  border-color: rgb(59, 130, 246,30%);
+}
+
+#intexttitle{
+  color: #3B82F6;
+}
+
+.Articletext{
+  font-size: 40px;
+}
+
+.header-link{
+  text-decoration:none;
+}
+
+.header-link:visited{
+  text_decoration:none;
 }
